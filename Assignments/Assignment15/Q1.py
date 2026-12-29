@@ -6,7 +6,7 @@ def main():
     Size = int(input("Enter Number of Elements : "))
 
     for i in range(Size):
-        No = int(input("Enter number : "))
+        No = int(input("Enter a number : "))
         Numbers.append(No)
 
     Result = list(map(Square,Numbers))
